@@ -22,17 +22,22 @@ ZIP 하나만 선택하세요. 세이브·상태·설정을 백업한 뒤 압축
 - 日本語設定：**Settings → Language** で日本語を選び、設定を保存してください。チートファイルはROMと同じフォルダーに同じベース名で置きます。
 - [Custom language files](https://github.com/GimoXagros/GameYob/blob/master/languages/README.md) · [Compatibility and known issues](https://github.com/GimoXagros/GameYob/blob/master/docs/features/emulation-compatibility.md) · [Local wireless link](https://github.com/GimoXagros/GameYob/blob/master/docs/features/wireless-link.md)
 
-### [v0.5.15](https://github.com/GimoXagros/GameYob/releases/tag/v0.5.15) · DS / DSi
+### [v0.5.16](https://github.com/GimoXagros/GameYob/releases/tag/v0.5.16) · DS / DSi
 
-[Standard ZIP](https://github.com/GimoXagros/GameYob/releases/download/v0.5.15/gameyob-v0.5.15.zip) · [Custom ZIP](https://github.com/GimoXagros/GameYob/releases/download/v0.5.15/gameyob-custom-v0.5.15.zip) · [Release notes / 변경 내역](https://github.com/GimoXagros/GameYob/blob/master/docs/releases/v0.5.15.md)
+[Standard ZIP](https://github.com/GimoXagros/GameYob/releases/download/v0.5.16/gameyob-v0.5.16.zip) · [Custom ZIP](https://github.com/GimoXagros/GameYob/releases/download/v0.5.16/gameyob-custom-v0.5.16.zip) · [Release notes / 변경 내역](https://github.com/GimoXagros/GameYob/blob/master/docs/releases/v0.5.16.md)
 
 - **Startup:** after changing Detect GBA, reset the game. The reporter confirmed Korean Pokémon Silver boots on a test build. See Debug → ROM Info for the active mode and BIOS detection.
-- **Saves:** retry a failed write before exiting. Keep the SD card inserted and back up remaining temporary or backup files.
-- **Printer:** enable Settings → GB Printer. Reprint old blank pages. In PC core tests, the Japanese and Korean editions of Tales of Phantasia: Narikiri Dungeon produced one 160×144 BMP per tested print. DS/DSi hardware confirmation is pending.
+- **Saves:** if a save cannot open, press A to retry or B to choose a ROM. Keep the card inserted on write failure. Return to P1 for state files and Suspend; Local Link uses separate `.sav` and `.sa2` files.
+- **Printer:** enable **Settings → GB Printer** before starting the game. Check the ROM folder for the newest numbered BMP, even if its name starts with eight hexadecimal characters. Reprint old blank pages. Narikiri Dungeon character prints combine the picture and caption at 75–125% density.
+- **Validation:** saves/RTC, Local Link and changed print density were reported working on test builds. Two-device NiFi and mode-specific retests are tracked in [TODO](https://github.com/GimoXagros/GameYob/blob/master/TODO.md).
 
-**한국어** · GBA 감지 설정을 바꾼 뒤에는 게임을 리셋하세요. 한국어판 포켓몬스터 은은 제보자가 테스트 빌드에서 정상 부팅을 확인했습니다. 저장 오류가 뜨면 SD 카드를 빼지 말고 다시 시도하세요. 설정에서 GB 프린터를 켜고 기존 백지 인쇄물은 다시 인쇄하세요. 테일즈의 그림과 하단 글자가 BMP 한 장으로 저장되는 것을 PC에서 확인했으며, 실기 확인은 남아 있습니다.
+**한국어** · 세이브를 열지 못하면 A로 재시도하거나 B로 ROM 선택 화면으로 돌아가세요. 기록 오류가 나도 SD 카드를 빼지 마세요. 로컬 링크에서는 1P로 전환해야 상태 저장·불러오기·삭제와 일시중단을 사용할 수 있습니다.
 
-**日本語** · GBA検出を変更したらリセットしてください。韓国語版ポケモン銀の起動はテスト版で報告者が実機確認しました。保存エラー時はSDカードを抜かずに再試行してください。設定でGBプリンターを有効にし、白紙になった画像は再印刷してください。テイルズの画像と下部の文字がBMP 1枚にまとまることをPCで確認しました。実機での印刷は未確認です。
+**설정 → GB 프린터**를 켜고 인쇄한 뒤 ROM 폴더에서 가장 최근 BMP를 확인하세요. 한글 파일은 앞에 영문과 숫자 8자리가 붙을 수 있습니다. 나리키리 던전은 농도 75~125%에서 그림과 이름을 160×144 한 장으로 저장합니다. 기존 백지는 다시 인쇄하세요.
+
+**日本語** · セーブを開けないときはAで再試行、BでROM選択に戻ります。書き込みエラー時はSDカードを抜かないでください。ローカルリンクのステート操作とサスペンドは1P専用です。
+
+**設定 → GBプリンター**をオンにし、ROMフォルダーで最新の連番BMPを確認してください。ファイル名が8桁の英数字で始まる場合があります。なりきりダンジョンでは濃度75～125%でキャラクターと名前を160×144のBMP 1枚に保存します。以前の白紙は再印刷してください。
 
 ### Updates and support / 업데이트 및 지원 / 更新とサポート
 
